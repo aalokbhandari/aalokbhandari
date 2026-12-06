@@ -1,10 +1,20 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img src=".github/assets/hero-light.svg" alt="Aalok Bhandari — software developer · postgres · business automation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img src=".github/assets/hero-light.svg" alt="Aalok Bhandari · fintech, credit scoring research, and AI automation"></picture>
 
-I build software for **messy real-world business processes**—high-compliance financial ledgers, multi-tenant database isolation, and offline-first sync that survives a dropped connection.
+## Software engineer and student researcher
 
-I joined my father's two-person travel agency straight out of high school in 2022. It ran on Excel sheets, paper ledgers and manual ticket tracking, so I used the company as a live testbed while carrying a full B.Sc. CSIT course load. Most of what follows came out of that.
+I'm Aalok Bhandari, a **Junior Software Engineer at Data Doodles Tech** and a **final-year B.Sc. CSIT student at Tribhuvan University** in Kathmandu, Nepal.
 
-**Latest:** I led Team 4NF to win **MBMC IdeaX 2026** with [Bhada](https://www.aalokbhandari.com.np/projects/bhada), bus fares for Kathmandu that are paid with no signal on the bus. In August the same team took **Best Presentation** at MBMC HackFest 2026 with [NiryatHub](https://www.aalokbhandari.com.np/projects/niryat-hub).
+I build backend systems for accounting, offline payments, and workflow automation. I'm currently researching credit scoring for Nepal's banks. I want to develop scoring methods that can be tested against repayment outcomes and explained to borrowers.
+
+- **Fintech.** I replaced paper and spreadsheets at my family's travel agency with a [double-entry VAT ledger](https://www.aalokbhandari.com.np/projects/vat-billing-system) that the agency uses today.
+- **Earlier research.** I co-authored an [unpublished undergraduate paper on risk-adaptive cloud access](https://www.aalokbhandari.com.np/projects/zta-risk-adaptive-authorization) and built an interactive prototype that combines machine learning with permission analysis.
+- **AI and automation.** I use large language models (LLMs) in tools like [Local Clipper](https://github.com/aalokbhandari/local-clipper), a self-hosted workspace for turning long videos into shorts.
+
+I'm open to software engineering roles and conversations about graduate research in credit risk and applied machine learning.
+
+[Portfolio](https://www.aalokbhandari.com.np/) · [Résumé](https://www.aalokbhandari.com.np/resume) · [Cloud authorization write-up](https://www.aalokbhandari.com.np/writing/risk-adaptive-authorization-for-hybrid-cloud-iam)
+
+I led Team 4NF to win **MBMC IdeaX 2026** with [Bhada](https://www.aalokbhandari.com.np/projects/bhada), a system for paying Kathmandu bus fares offline. The team also won **Best Presentation** at MBMC HackFest 2026 with [NiryatHub](https://www.aalokbhandari.com.np/projects/niryat-hub).
 
 > **If I claim I built it, the repository should be able to prove it.**
 
@@ -154,4 +164,4 @@ If you have something that needs building — or something already built that ha
 
 <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/signature-dark.svg"><img src=".github/assets/signature-light.svg" alt="Building systems, not collecting stacks."></picture>
 
-<sub><i>Last updated: October 2026</i></sub>
+<sub><i>Last updated: December 2026</i></sub>
